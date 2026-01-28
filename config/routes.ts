@@ -36,6 +36,18 @@
 		component: './RandomUser',
 		icon: 'ArrowsAltOutlined',
 	},
+	{
+		path: '/guess-number',
+		name: 'Guess Number',
+		component: './guess-number',
+		icon: 'NumberOutlined',
+	},
+	{
+		path: '/todo-list',
+		name: 'Todo List',
+		component: './todo-list',
+		icon: 'CheckSquareOutlined',
+	},
 
 	// DANH MUC HE THONG
 	// {
